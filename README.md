@@ -1,2 +1,1 @@
-# synapse-atlas
-Synapse Atlas — Interactive 3D living map of collective cognitive networks and thought propagation.
+# Synapse Atlas\n\nInteractive 3D visualization of collective cognitive networks.\n\nClick to inject new ideas. Watch thought clusters form and strengthen connections in real time.\n\n**Tech:** Three.js · Bloom · Generative network\n\nVadym Rogynskyi · 2026
